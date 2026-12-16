@@ -1,0 +1,19 @@
+/target
+/dist
+# 123 MB, over GitHub's file limit: fetch with scripts/fetch-mpv.ps1
+/vendor/mpv/libmpv-2.dll
+
+# Local configuration, credentials and diagnostics
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.dmp
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
